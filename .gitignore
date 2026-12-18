@@ -9,3 +9,10 @@ cosmic/.config/cosmic/com.system76.CosmicPortal/v1/screenshot
 # Cargo.lock / src/ out of $HOME, but git still needs to ignore build output.
 # NOTE: Cargo.lock is intentionally NOT ignored — it pins installed versions.
 cargo/target/
+
+# ssh package: only .ssh/config is tracked. On a machine without ~/.ssh, stow
+# links the whole directory to the repo and whatever ssh writes there (keys,
+# known_hosts) lands inside it. Create ~/.ssh with mode 700 before stowing it,
+# and keep everything but the config out of git.
+ssh/.ssh/*
+!ssh/.ssh/config
