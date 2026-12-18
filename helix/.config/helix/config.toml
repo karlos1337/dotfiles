@@ -5,9 +5,20 @@ line-number = "absolute"
 mouse = false
 shell = ["bash", "-c"]
 auto-format = true
+jump-label-alphabet = "hjklasdfgyuiopqwertnmzxcvb"
+
+[editor.lsp]
+# documentColor requests slow tsserver startup and log timeout noise with the
+# vue typescript plugin
+display-color-swatches = false
 
 [editor.auto-save]
 after-delay = { enable = true }
+
+[editor.statusline]
+left = ["mode", "spinner", "file-name", "file-modification-indicator", "version-control"]
+center = []
+right = ["diagnostics", "workspace-diagnostics", "selections", "position", "position-percentage", "file-type"]
 
 [keys.normal]
 C-g = [
@@ -22,8 +33,12 @@ j = { k = "normal_mode" }
 
 [keys.normal.space]
 m = [
-  ':insert-output glow -p -w %sh{stty size </dev/tty | cut -d" " -f2} "%{buffer_name}" >/dev/tty',
-  ':redraw',
+  ':write',
+  ':sh setsid alacritty --class markdown-preview -e $HOME/.config/helix/scripts/md-glow.sh "%{buffer_name}" >/dev/null 2>&1 </dev/null &',
+]
+M = [
+  ':write',
+  ':sh setsid $HOME/.config/helix/scripts/md-browser.sh "%{buffer_name}" >/dev/null 2>&1 </dev/null &',
 ]
 e = [
   ':sh rm -f /tmp/unique-file-h21a434',

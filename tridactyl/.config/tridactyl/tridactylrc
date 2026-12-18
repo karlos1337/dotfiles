@@ -1,1 +1,490 @@
-{"configversion":"2.0","subconfigs":{"www.google.com":{"followpagepatterns":{"next":["Next"],"prev":["Previous"]},"nmaps":{"gi":"composite focusinput -l ; text.end_of_line"}},"^https://web.whatsapp.com":{"nmaps":{"f":"hint -c [tabindex]:not(.two)>div,a","F":"hint -bc [tabindex]:not(.two)>div,a"}},"^https://teams.microsoft.com":{"modeindicator":"false"},"^https://teams.live.com":{"modeindicator":"false"}},"modesubconfigs":{"normal":{},"insert":{"countaware":"false"},"input":{"countaware":"false"},"ignore":{"countaware":"false"},"ex":{},"hint":{},"visual":{}},"priority":0,"exmaps":{"<Enter>":"ex.accept_line","<C-Enter>":"ex.execute_ex_on_completion","<C-j>":"ex.accept_line","<C-m>":"ex.accept_line","<Escape>":"ex.hide_and_clear","<C-[>":"ex.hide_and_clear","<ArrowUp>":"ex.prev_history_or_completion","<ArrowDown>":"ex.next_history_or_completion","<PageUp>":"ex.prev_completion 15","<PageDown>":"ex.next_completion 15","<S-Delete>":"ex.execute_ex_on_completion_args tabclose","<A-b>":"text.backward_word","<A-f>":"text.forward_word","<C-e>":"text.end_of_line","<A-d>":"text.kill_word","<S-Backspace>":"text.backward_kill_word","<C-u>":"text.backward_kill_line","<C-k>":"text.kill_line","<C-f>":"ex.complete","<Tab>":"ex.next_completion","<S-Tab>":"ex.prev_completion","<Space>":"ex.insert_character_or_completion","<C-Space>":"ex.insert_space","<C-o>yy":"ex.copy_completion","<C-o>t":"ex.execute_ex_on_completion_args tabopen -b","<C-o>w":"ex.execute_ex_on_completion_args winopen","<C-o>x":"ex.execute_ex_on_all_completions"},"ignoremaps":{"<S-Insert>":"mode normal","<AC-Escape>":"mode normal","<AC-`>":"mode normal","<S-Escape>":"mode normal","<C-o>":"nmode normal 1 mode ignore"},"imaps":{"<Escape>":"composite unfocus | mode normal","<C-[>":"composite unfocus | mode normal","<C-i>":"editor","<AC-Escape>":"mode normal","<AC-`>":"mode normal","<S-Escape>":"mode ignore","<C-o>":"nmode normal 1 mode ignore"},"inputmaps":{"<Tab>":"focusinput -n","<S-Tab>":"focusinput -N","🕷🕷INHERITS🕷🕷":"imaps"},"superignore":"false","nmaps":{"<A-p>":"pin","<A-m>":"mute toggle","<F1>":"help","o":"fillcmdline open","O":"current_url open","w":"fillcmdline winopen","W":"current_url winopen","t":"fillcmdline tabopen","]]":"followpage next","[[":"followpage prev","[c":"urlincrement -1","]c":"urlincrement 1","<C-x>":"urlincrement -1","<C-a>":"urlincrement 1","T":"current_url tabopen","yy":"clipboard yank","ys":"clipboard yankshort","yq":"text2qr --timeout 5","yc":"clipboard yankcanon","ym":"clipboard yankmd","yo":"clipboard yankorg","yt":"clipboard yanktitle","gh":"home","gH":"home true","p":"clipboard open","P":"clipboard tabopen","j":"scrollline 10","<C-e>":"scrollline 10","k":"scrollline -10","<C-y>":"scrollline -10","h":"scrollpx -50","l":"scrollpx 50","G":"scrollto 100","gg":"scrollto 0","<C-u>":"scrollpage -0.5","<C-d>":"scrollpage 0.5","<C-f>":"scrollpage 1","<C-b>":"scrollpage -1","<C-v>":"nmode ignore 1 mode normal","$":"scrollto 100 x","^":"scrollto 0 x","H":"back","L":"forward","<C-o>":"jumpprev","<C-i>":"jumpnext","d":"tabclose","D":"js tri.excmds.composite('tabprev;', 'tabclose #')","gx0":"tabclosealltoleft","gx$":"tabclosealltoright","<<":"tabmove -1",">>":"tabmove +1","u":"undo","U":"undo window","r":"reload","R":"reloadhard","x":"stop","gi":"focusinput","gI":"hintinput","g?":"rot13","g!":"jumble","g;":"changelistjump -1","J":"tabprev","K":"tabnext","gt":"tabnext_gt","gT":"tabprev","g^":"tabfirst","g0":"tabfirst","g$":"tablast","ga":"tabaudio","gr":"reader","gu":"urlparent","gU":"urlroot","gf":"viewsource",":":"fillcmdline_notrail","s":"fillcmdline open search","S":"fillcmdline tabopen search","M":"gobble 1 quickmark","B":"fillcmdline taball","b":"fillcmdline tab","ZZ":"qall","f":"hint","F":"hint -b","gF":"hint -qb",";i":"hint -i",";b":"hint -b",";o":"hint",";I":"hint -I",";k":"hint -k",";K":"hint -K",";y":"hint -y",";Y":"hint -cF img i => tri.excmds.yankimage(tri.urlutils.getAbsoluteURL(i.src))",";p":"hint -p",";h":"hint -h","v":"hint -h",";P":"hint -P",";r":"hint -r",";s":"hint -s",";S":"hint -S",";a":"hint -a",";A":"hint -A",";;":"hint -; *",";#":"hint -#",";v":"hint -W mpvsafe",";V":"hint -V",";w":"hint -w",";t":"hint -W tabopen",";O":"hint -W fillcmdline_notrail open ",";W":"hint -W fillcmdline_notrail winopen ",";T":"hint -W fillcmdline_notrail tabopen ",";d":"hint -W tabopen --discard",";gd":"hint -qW tabopen --discard",";z":"hint -z",";m":"hint -JFc img i => tri.excmds.open('https://lens.google.com/uploadbyurl?url='+i.src)",";M":"hint -JFc img i => tri.excmds.tabopen('https://lens.google.com/uploadbyurl?url='+i.src)",";gi":"hint -qi",";gI":"hint -qI",";gk":"hint -qk",";gy":"hint -qy",";gp":"hint -qp",";gP":"hint -qP",";gr":"hint -qr",";gs":"hint -qs",";gS":"hint -qS",";ga":"hint -qa",";gA":"hint -qA",";g;":"hint -q;",";g#":"hint -q#",";gv":"hint -qW mpvsafe",";gw":"hint -qw",";gb":"hint -qb",";gF":"hint -qb",";gf":"hint -q","<S-Insert>":"mode ignore","<AC-Escape>":"mode ignore","<AC-`>":"mode ignore","<S-Escape>":"mode ignore","<Escape>":"composite mode normal ; hidecmdline","<C-[>":"composite mode normal ; hidecmdline","a":"current_url bmark","A":"bmark","zi":"zoom 0.1 true","zo":"zoom -0.1 true","zm":"zoom 0.5 true","zr":"zoom -0.5 true","zM":"zoom 0.5 true","zR":"zoom -0.5 true","zz":"zoom 0","zI":"zoom 3","zO":"zoom 0.3",".":"repeat","<AS-ArrowUp><AS-ArrowUp><AS-ArrowDown><AS-ArrowDown><AS-ArrowLeft><AS-ArrowRight><AS-ArrowLeft><AS-ArrowRight>ba":"open https://www.youtube.com/watch?v=M3iOROuTuMA","m":"gobble 1 markadd","`":"gobble 1 markjump",";x":"hint -F e => { const pos = tri.dom.getAbsoluteCentre(e); tri.excmds.exclaim_quiet(\"xdotool mousemove --sync \" + window.devicePixelRatio * pos.x + \" \" + window.devicePixelRatio * pos.y + \"; xdotool click 1\")}",";c":"hint -F e => { const pos = tri.dom.getAbsoluteCentre(e); tri.excmds.exclaim_quiet(\"xdotool mousemove --sync \" + window.devicePixelRatio * pos.x + \" \" + window.devicePixelRatio * pos.y + \"; xdotool click 3\")}",";:":"hint -F e => { const pos = tri.dom.getAbsoluteCentre(e); tri.excmds.exclaim_quiet(\"xdotool mousemove --sync \" + window.devicePixelRatio * pos.x + \" \" + window.devicePixelRatio * pos.y)}",";X":"hint -F e => { const pos = tri.dom.getAbsoluteCentre(e); tri.excmds.exclaim_quiet(\"xdotool mousemove --sync \" + window.devicePixelRatio * pos.x + \" \" + window.devicePixelRatio * pos.y + \"; xdotool keydown ctrl+shift; xdotool click 1; xdotool keyup ctrl+shift\")}","/":"fillcmdline find","?":"fillcmdline find --reverse","n":"findnext --search-from-view","N":"findnext --search-from-view --reverse","gn":"findselect","gN":"composite findnext --search-from-view --reverse; findselect",",<Space>":"nohlsearch","gna":"tabopen https://gemini.google.com/app/bbcd62ddbb1d66bd","goa":"open https://gemini.google.com/app/bbcd62ddbb1d66bd","gwa":"winopen https://gemini.google.com/app/bbcd62ddbb1d66bd","gpa":"winopen -private https://gemini.google.com/app/bbcd62ddbb1d66bd"},"vmaps":{"0":"js tri.dom.getSelection().modify(\"extend\",\"backward\",\"lineboundary\")","<Escape>":"composite js tri.dom.getSelection().empty(); mode normal; hidecmdline","<C-[>":"composite js tri.dom.getSelection().empty(); mode normal ; hidecmdline","y":"composite js tri.dom.getSelection().toString() | clipboard yank","#":"composite js document.location + '#:~:text=' + encodeURIComponent(tri.dom.getSelection().toString()) | clipboard yank","s":"composite js tri.dom.getSelection().toString() | fillcmdline open search","S":"composite js tri.dom.getSelection().toString() | fillcmdline tabopen search","l":"js\n            const sel = tri.dom.getSelection();\n            tri.visual.extendByCharacter(sel, \"forward\");\n        ","h":"js\n            const sel = tri.dom.getSelection();\n            tri.visual.extendByCharacter(sel, \"backward\");\n        ","e":"js tri.dom.getSelection().modify(\"extend\",\"forward\",\"word\")","w":"js tri.visual.extendByWord(tri.dom.getSelection())","b":"js let s=tri.dom.getSelection(); s.modify(\"extend\",\"backward\",\"character\"); s.modify(\"extend\",\"backward\",\"word\"); s.modify(\"extend\",\"forward\",\"character\")","j":"js tri.dom.getSelection().modify(\"extend\",\"forward\",\"line\")","q":"composite js tri.dom.getSelection().toString() | text2qr --timeout 5","k":"js tri.dom.getSelection().modify(\"extend\",\"backward\",\"line\")","$":"js tri.dom.getSelection().modify(\"extend\",\"forward\",\"lineboundary\")","=":"js let s = tri.dom.getSelection(); let n = s.anchorNode.parentNode; let r = n.ownerDocument.createRange(); s.removeAllRanges(); r.selectNodeContents(n); s.addRange(r)","o":"js tri.visual.reverseSelection(tri.dom.getSelection())","🕷🕷INHERITS🕷🕷":"nmaps"},"hintmaps":{"<Backspace>":"hint.popKey","<Escape>":"hint.reset","<C-[>":"hint.reset","<Tab>":"hint.focusNextHint","<S-Tab>":"hint.focusPreviousHint","<ArrowUp>":"hint.focusTopHint","<ArrowDown>":"hint.focusBottomHint","<ArrowLeft>":"hint.focusLeftHint","<ArrowRight>":"hint.focusRightHint","<Enter>":"hint.selectFocusedHint","<Space>":"hint.selectFocusedHint"},"browsermaps":{"<C-,>":"escapehatch","<C-6>":"tab #"},"leavegithubalone":"false","blacklistkeys":["/"],"autocmds":{"DocFocus":{},"DocBlur":{},"DocStart":{},"DocLoad":{"^https://github.com/tridactyl/tridactyl/issues/new$":"issue"},"DocEnd":{},"TriStart":{".*":"source_quiet"},"TabEnter":{},"TabLeft":{},"ModeEnter":{},"ModeLeave":{},"FullscreenChange":{},"FullscreenEnter":{},"FullscreenLeft":{}},"keytranslatemap":{},"usekeytranslatemap":"true","countaware":"true","keyboardlayoutforce":"false","keyboardlayoutbase":"qwerty","keyboardlayoutoverrides":{},"autocontain":{},"proxy":"","proxies":{},"noproxy":"false","autocontainmode":"strict","exaliases":{"alias":"command","au":"autocmd","aucon":"autocontain","audel":"autocmddelete","audelete":"autocmddelete","blacklistremove":"autocmddelete DocStart","b":"tab","d":"dialog","clsh":"clearsearchhighlight","downloads":"tabopen about:downloads","nohlsearch":"clearsearchhighlight","noh":"clearsearchhighlight","o":"open","w":"winopen","t":"tabopen","tabgroupabort":"tgroupabort","tabgroupclose":"tgroupclose","tabgroupcreate":"tgroupcreate","tabgrouplast":"tgrouplast","tabgroupmove":"tgroupmove","tabgrouprename":"tgrouprename","tabgroupswitch":"tgroupswitch","tabnew":"tabopen","tabm":"tabmove","tabo":"fillcmdline_tmp 3000 The :tabo alias has been removed. You can add it back with :command tabo tabonly","tn":"tabnext_gt","bn":"tabnext_gt","tnext":"tabnext_gt","bnext":"tabnext_gt","tp":"tabprev","tN":"tabprev","bp":"tabprev","bN":"tabprev","tprev":"tabprev","bprev":"tabprev","bfirst":"tabfirst","blast":"tablast","tfirst":"tabfirst","tlast":"tablast","buffer":"tab","bufferall":"taball","bd":"tabclose","bdelete":"tabclose","quit":"tabclose","q":"tabclose","qa":"qall","sanitize":"sanitise","saveas!":"saveas --cleanup --overwrite","tutorial":"tutor","glossary":"define","h":"help","unmute":"mute unmute","authors":"credits","openwith":"hint -W","!":"exclaim","!s":"exclaim_quiet","containerremove":"containerdelete","colours":"colourscheme","colorscheme":"colourscheme","colors":"colourscheme","man":"help","!js":"fillcmdline_tmp 3000 !js is deprecated. Please use js instead","!jsb":"fillcmdline_tmp 3000 !jsb is deprecated. Please use jsb instead","findrc":"js tri.native.getrcpath().then(tri.excmds.fillcmdline_notrail)","get_current_url":"js tri.urlutils.decodeUrlForDisplay(document.location.href)","current_url":"composite get_current_url | fillcmdline_notrail ","stop":"js window.stop()","zo":"zoom","installnative":"nativeinstall","nativeupdate":"updatenative","mkt":"mktridactylrc","mkt!":"mktridactylrc -f","mktridactylrc!":"mktridactylrc -f","mpvsafe":"js -p tri.excmds.shellescape(JS_ARG).then(url => tri.excmds.exclaim_quiet('mpv --no-terminal ' + url))","drawingstop":"mouse_mode","exto":"extoptions","extpreferences":"extoptions","extp":"extpreferences","prefset":"setpref","prefremove":"removepref","tabclosealltoright":"tabcloseallto right","tabclosealltoleft":"tabcloseallto left","reibadailty":"jumble","smoothscrollwizard":"composite set smoothscroll true; unbind h; unbind j; unbind k; unbind l; unbind <C-u>; unbind <C-d>; bind <D-j> scrollstart 0 100; bind <D-k> scrollstart 0 -100; bind <D-h> scrollstart -100 0; bind <D-l> scrollstart 100 0; bind <DC-d> scrollstart 0 500; bind <DC-u> scrollstart 0 -500; bind <U-j> scrollstop; bind <U-k> scrollstop; bind <U-h> scrollstop; bind <U-l> scrollstop; bind <U-J> scrollstop; bind <U-K> scrollstop; bind <U-H> scrollstop; bind <U-L> scrollstop; bind <UC-u> scrollstop; bind <UC-d> scrollstop; bind <UC-U> scrollstop; bind <UC-D> scrollstop; fillcmdline_tmp 2000 smooth scroll binds set up","nosmoothscrollwizard":"composite set smoothscroll false; reset <D-j>; reset <D-k>; reset <D-h>; reset <D-l>; reset <DC-d>; reset <DC-u>; reset <U-j>; reset <U-k>; reset <U-h>; reset <U-l>; reset <U-J>; reset <U-K>; reset <U-H>; reset <U-L>; reset <UC-u>; reset <UC-d>; reset <UC-U>; reset <UC-D>; reset j; reset k; reset h; reset l; reset <C-d>; reset <C-u>; reset <C-f>; reset <C-b>; fillcmdline_tmp 2000 original scroll binds restored","scrollsmoothwizard":"smoothscrollwizard","noscrollsmoothwizard":"nosmoothscrollwizard"},"abbreviations":{},"followpagepatterns":{"next":["^(next|newer|neuer(e[mnrs]?)?|nächst(e[mnrs]?)?|weiter(e[mnrs]?)?|suivante?s?|prochaine?s?|successiv[oaie]|seguent[ei]|avanti|siguientes?|próxim[oa]s?)\\b","›|>","»","more"],"prev":["^(prev(ious)?|older|vorherig(e[mnrs]?)?|älter(e[mnrs]?)?|zurück|précédente?s?|precedent[ei]|indietro|anterior(es)?|atrás)\\b","‹|<","«"]},"searchengine":"","searchurls":{"google":"https://www.google.com/search?udm=14&q=","scholar":"https://scholar.google.com/scholar?q=","bing":"https://www.bing.com/search?q=","duckduckgo":"https://duckduckgo.com/?q=","youtube":"https://www.youtube.com/results?search_query="},"jsurls":{},"newtab":"","viewsource":"tridactyl","homepages":[],"hintchars":"hjklasdfgyuiopqwertnmzxcvb","hintfiltermode":"simple","hintnames":"short","hintuppercase":"true","hintdelay":300,"hintshift":"false","hintautoselect":"true","hinthideobscured":"false","allowautofocus":"true","preventautofocusjackhammer":"false","commandlineterriblewebsitefix":"false","smoothscroll":"false","scrollduration":100,"tabopenpos":"next","tabclosepinned":"true","tabsort":"default","relatedopenpos":"related","ttsvoice":"default","ttsvolume":1,"ttsrate":1,"ttspitch":1,"gimode":"nextinput","cursorpos":"end","theme":"default","themeprivacy":"false","customthemes":{},"modeindicator":"true","modeindicatormodes":{"normal":"true","insert":"true","input":"true","ignore":"true","ex":"true","hint":"true","visual":"true"},"jumpdelay":3000,"markjumpnoisy":"true","logging":{"cmdline":"warning","containers":"warning","controller":"warning","excmd":"error","hinting":"warning","messaging":"warning","native":"warning","performance":"warning","state":"warning","styling":"warning","autocmds":"warning","profiles":"warning"},"noiframe":"lazy","noiframeon":[],"editorcmd":"auto","editorusehtml":"false","rsscmd":"yank %u","browser":"firefox","yankto":"clipboard","putfrom":"clipboard","externalclipboardcmd":"auto","downloadsskiphistory":"false","downloadforbiddenchars":"/\u0000","downloadforbiddenreplacement":"_","downloadforbiddennames":"","downloadfilenamemarker":"%","nativeinstallcmd":"curl -fsSl https://raw.githubusercontent.com/tridactyl/native_messenger/master/installers/install.sh -o /tmp/trinativeinstall.sh && sh /tmp/trinativeinstall.sh %TAG","update":{"nag":true,"nagwait":7,"lastnaggedversion":"1.14.0","lastchecktime":1790840886661,"checkintervalsecs":86400},"profiledir":"auto","tabopencontaineraware":"false","containerindicator":"true","auconcreatecontainer":"true","tabgroupnewtaburls":{},"tabshowhidden":"false","historyresults":50,"historysort":"frequency","bmarkopen":"true","searchurlopen":"true","bmarkweight":100,"bmarkfoldersearch":"false","searchurlweight":150,"gotoselector":"h1, h2, h3, h4, h5, h6","completions":{"Goto":{"autoselect":"true"},"Tab":{"autoselect":"true","initialposition":"top","statusstylepretty":"false"},"TabAll":{"autoselect":"true"},"TabGroup":{"autoselect":"true"},"Rss":{"autoselect":"true"},"Bmark":{"autoselect":"true"},"History":{"autoselect":"false"},"Sessions":{"autoselect":"true"}},"findresults":-1,"findcontextlen":50,"findcase":"smart","findhighlighttimeout":0,"incsearch":"true","minincsearchlen":3,"csp":"untouched","wordpattern":"[^\\s]+","perfcounters":"false","perfsamples":"10000","modeindicatorshowkeys":"false","modeindicatorshowlastex":"false","repeatblacklist":[],"urlparenttrailingslash":"true","urlparentignorefragment":"false","urlparentignoresearch":"false","urlparentignorepathregexp":"","visualenterauto":"true","visualexitauto":"true","escapehatchsidebarhack":"true","completionfuzziness":0.3,"readerurlintitle":"false","hintstyles":{"fg":"all","bg":"all","outline":"all","overlay":"none","overlayoutline":"none"},"reader_articles":{}}
+"
+" General Settings
+"
+
+set modesubconfigs.insert.countaware false
+set modesubconfigs.input.countaware false
+set modesubconfigs.ignore.countaware false
+set priority 0
+set superignore false
+bind ;; hint -; *
+bind ;g; hint -q;
+bind <Escape> composite mode normal ; hidecmdline
+bind <C-[> composite mode normal ; hidecmdline
+bind gN composite findnext --search-from-view --reverse; findselect
+bind --mode=visual <Escape> composite js tri.dom.getSelection().empty(); mode normal; hidecmdline
+bind --mode=visual <C-[> composite js tri.dom.getSelection().empty(); mode normal ; hidecmdline
+bind --mode=visual l js tri.visual.extendByCharacter(tri.dom.getSelection(), "forward")
+bind --mode=visual h js tri.visual.extendByCharacter(tri.dom.getSelection(), "backward")
+bind --mode=visual b js let s=tri.dom.getSelection(); s.modify("extend","backward","character"); s.modify("extend","backward","word"); s.modify("extend","forward","character")
+bind --mode=visual = js let s = tri.dom.getSelection(); let n = s.anchorNode.parentNode; let r = n.ownerDocument.createRange(); s.removeAllRanges(); r.selectNodeContents(n); s.addRange(r)
+set leavegithubalone false
+set blacklistkeys ["/"]
+set usekeytranslatemap true
+set countaware true
+set keyboardlayoutforce false
+set keyboardlayoutbase qwerty
+set noproxy false
+set autocontainmode strict
+set followpagepatterns.next ["^(next|newer|neuer(e[mnrs]?)?|n\u00e4chst(e[mnrs]?)?|weiter(e[mnrs]?)?|suivante?s?|prochaine?s?|successiv[oaie]|seguent[ei]|avanti|siguientes?|pr\u00f3xim[oa]s?)\\b", "\u203a|>", "\u00bb", "more"]
+set followpagepatterns.prev ["^(prev(ious)?|older|vorherig(e[mnrs]?)?|\u00e4lter(e[mnrs]?)?|zur\u00fcck|pr\u00e9c\u00e9dente?s?|precedent[ei]|indietro|anterior(es)?|atr\u00e1s)\\b", "\u2039|<", "\u00ab"]
+set searchurls.google https://www.google.com/search?udm=14&q=
+set searchurls.scholar https://scholar.google.com/scholar?q=
+set searchurls.bing https://www.bing.com/search?q=
+set searchurls.duckduckgo https://duckduckgo.com/?q=
+set searchurls.youtube https://www.youtube.com/results?search_query=
+set viewsource tridactyl
+set homepages []
+set hintchars hjklasdfgyuiopqwertnmzxcvb
+set hintfiltermode simple
+set hintnames short
+set hintuppercase true
+set hintdelay 300
+set hintshift false
+set hintautoselect true
+set hinthideobscured false
+set allowautofocus true
+set preventautofocusjackhammer false
+set commandlineterriblewebsitefix false
+set smoothscroll false
+set scrollduration 100
+set tabopenpos next
+set tabclosepinned true
+set tabsort default
+set relatedopenpos related
+set ttsvoice default
+set ttsvolume 1
+set ttsrate 1
+set ttspitch 1
+set gimode nextinput
+set cursorpos end
+set theme default
+set themeprivacy false
+set modeindicator true
+set modeindicatormodes.normal true
+set modeindicatormodes.insert true
+set modeindicatormodes.input true
+set modeindicatormodes.ignore true
+set modeindicatormodes.ex true
+set modeindicatormodes.hint true
+set modeindicatormodes.visual true
+set jumpdelay 3000
+set markjumpnoisy true
+set logging.cmdline warning
+set logging.containers warning
+set logging.controller warning
+set logging.excmd error
+set logging.hinting warning
+set logging.messaging warning
+set logging.native warning
+set logging.performance warning
+set logging.state warning
+set logging.styling warning
+set logging.autocmds warning
+set logging.profiles warning
+set noiframe lazy
+set noiframeon []
+set editorcmd auto
+set editorusehtml false
+set rsscmd yank %u
+set browser firefox
+set yankto clipboard
+set putfrom clipboard
+set externalclipboardcmd auto
+set downloadsskiphistory false
+set downloadforbiddenreplacement _
+set downloadfilenamemarker %
+set nativeinstallcmd curl -fsSl https://raw.githubusercontent.com/tridactyl/native_messenger/master/installers/install.sh -o /tmp/trinativeinstall.sh && sh /tmp/trinativeinstall.sh %TAG
+set update.nag True
+set update.nagwait 7
+set update.lastnaggedversion 1.14.0
+set update.lastchecktime 1790840886661
+set update.checkintervalsecs 86400
+set profiledir auto
+set tabopencontaineraware false
+set containerindicator true
+set auconcreatecontainer true
+set tabshowhidden false
+set historyresults 50
+set historysort frequency
+set bmarkopen true
+set searchurlopen true
+set bmarkweight 100
+set bmarkfoldersearch false
+set searchurlweight 150
+set gotoselector h1, h2, h3, h4, h5, h6
+set completions.Goto.autoselect true
+set completions.Tab.autoselect true
+set completions.Tab.initialposition top
+set completions.Tab.statusstylepretty false
+set completions.TabAll.autoselect true
+set completions.TabGroup.autoselect true
+set completions.Rss.autoselect true
+set completions.Bmark.autoselect true
+set completions.History.autoselect false
+set completions.Sessions.autoselect true
+set findresults -1
+set findcontextlen 50
+set findcase smart
+set findhighlighttimeout 0
+set incsearch true
+set minincsearchlen 3
+set csp untouched
+set wordpattern [^\s]+
+set perfcounters false
+set perfsamples 10000
+set modeindicatorshowkeys false
+set modeindicatorshowlastex false
+set repeatblacklist []
+set urlparenttrailingslash true
+set urlparentignorefragment false
+set urlparentignoresearch false
+set visualenterauto true
+set visualexitauto true
+set escapehatchsidebarhack true
+set completionfuzziness 0.3
+set readerurlintitle false
+set hintstyles.fg all
+set hintstyles.bg all
+set hintstyles.outline all
+set hintstyles.overlay none
+set hintstyles.overlayoutline none
+"
+" Binds
+"
+
+bindurl ^https://web.whatsapp.com f hint -c [tabindex]:not(.two)>div,a
+bindurl ^https://web.whatsapp.com F hint -bc [tabindex]:not(.two)>div,a
+bind --mode=ex <Enter> ex.accept_line
+bind --mode=ex <C-Enter> ex.execute_ex_on_completion
+bind --mode=ex <C-j> ex.accept_line
+bind --mode=ex <C-m> ex.accept_line
+bind --mode=ex <Escape> ex.hide_and_clear
+bind --mode=ex <C-[> ex.hide_and_clear
+bind --mode=ex <ArrowUp> ex.prev_history_or_completion
+bind --mode=ex <ArrowDown> ex.next_history_or_completion
+bind --mode=ex <PageUp> ex.prev_completion 15
+bind --mode=ex <PageDown> ex.next_completion 15
+bind --mode=ex <S-Delete> ex.execute_ex_on_completion_args tabclose
+bind --mode=ex <A-b> text.backward_word
+bind --mode=ex <A-f> text.forward_word
+bind --mode=ex <C-e> text.end_of_line
+bind --mode=ex <A-d> text.kill_word
+bind --mode=ex <S-Backspace> text.backward_kill_word
+bind --mode=ex <C-u> text.backward_kill_line
+bind --mode=ex <C-k> text.kill_line
+bind --mode=ex <C-f> ex.complete
+bind --mode=ex <Tab> ex.next_completion
+bind --mode=ex <S-Tab> ex.prev_completion
+bind --mode=ex <Space> ex.insert_character_or_completion
+bind --mode=ex <C-Space> ex.insert_space
+bind --mode=ex <C-o>yy ex.copy_completion
+bind --mode=ex <C-o>t ex.execute_ex_on_completion_args tabopen -b
+bind --mode=ex <C-o>w ex.execute_ex_on_completion_args winopen
+bind --mode=ex <C-o>x ex.execute_ex_on_all_completions
+bind --mode=ignore <S-Insert> mode normal
+bind --mode=ignore <AC-Escape> mode normal
+bind --mode=ignore <AC-`> mode normal
+bind --mode=ignore <S-Escape> mode normal
+bind --mode=ignore <C-o> nmode normal 1 mode ignore
+bind --mode=insert <Escape> composite unfocus | mode normal
+bind --mode=insert <C-[> composite unfocus | mode normal
+bind --mode=insert <C-i> editor
+bind --mode=insert <AC-Escape> mode normal
+bind --mode=insert <AC-`> mode normal
+bind --mode=insert <S-Escape> mode ignore
+bind --mode=insert <C-o> nmode normal 1 mode ignore
+bind --mode=input <Tab> focusinput -n
+bind --mode=input <S-Tab> focusinput -N
+bind <A-p> pin
+bind <A-m> mute toggle
+bind <F1> help
+bind o fillcmdline open
+bind O current_url open
+bind w fillcmdline winopen
+bind W current_url winopen
+bind t fillcmdline tabopen
+bind ]] followpage next
+bind [[ followpage prev
+bind [c urlincrement -1
+bind ]c urlincrement 1
+bind <C-x> urlincrement -1
+bind <C-a> urlincrement 1
+bind T current_url tabopen
+bind yy clipboard yank
+bind ys clipboard yankshort
+bind yq text2qr --timeout 5
+bind yc clipboard yankcanon
+bind ym clipboard yankmd
+bind yo clipboard yankorg
+bind yt clipboard yanktitle
+bind gh home
+bind gH home true
+bind p clipboard open
+bind P clipboard tabopen
+bind j scrollline 10
+bind <C-e> scrollline 10
+bind k scrollline -10
+bind <C-y> scrollline -10
+bind h scrollpx -50
+bind l scrollpx 50
+bind G scrollto 100
+bind gg scrollto 0
+bind <C-u> scrollpage -0.5
+bind <C-d> scrollpage 0.5
+bind <C-f> scrollpage 1
+bind <C-b> scrollpage -1
+bind <C-v> nmode ignore 1 mode normal
+bind $ scrollto 100 x
+bind ^ scrollto 0 x
+bind H back
+bind L forward
+bind <C-o> jumpprev
+bind <C-i> jumpnext
+bind d tabclose
+bind D js tri.excmds.composite('tabprev;', 'tabclose #')
+bind gx0 tabclosealltoleft
+bind gx$ tabclosealltoright
+bind << tabmove -1
+bind >> tabmove +1
+bind u undo
+bind U undo window
+bind r reload
+bind R reloadhard
+bind x stop
+bind gi focusinput
+bind gI hintinput
+bind g? rot13
+bind g! jumble
+bind g; changelistjump -1
+bind J tabprev
+bind K tabnext
+bind gt tabnext_gt
+bind gT tabprev
+bind g^ tabfirst
+bind g0 tabfirst
+bind g$ tablast
+bind ga tabaudio
+bind gr reader
+bind gu urlparent
+bind gU urlroot
+bind gf viewsource
+bind : fillcmdline_notrail
+bind s fillcmdline open search
+bind S fillcmdline tabopen search
+bind M gobble 1 quickmark
+bind B fillcmdline taball
+bind b fillcmdline tab
+bind ZZ qall
+bind f hint
+bind F hint -b
+bind gF hint -qb
+bind ;i hint -i
+bind ;b hint -b
+bind ;o hint
+bind ;I hint -I
+bind ;k hint -k
+bind ;K hint -K
+bind ;y hint -y
+bind ;Y hint -cF img i => tri.excmds.yankimage(tri.urlutils.getAbsoluteURL(i.src))
+bind ;p hint -p
+bind ;h hint -h
+bind v hint -h
+bind ;P hint -P
+bind ;r hint -r
+bind ;s hint -s
+bind ;S hint -S
+bind ;a hint -a
+bind ;A hint -A
+bind ;# hint -#
+bind ;v hint -W mpvsafe
+bind ;V hint -V
+bind ;w hint -w
+bind ;t hint -W tabopen
+bind ;O hint -W fillcmdline_notrail open 
+bind ;W hint -W fillcmdline_notrail winopen 
+bind ;T hint -W fillcmdline_notrail tabopen 
+bind ;d hint -W tabopen --discard
+bind ;gd hint -qW tabopen --discard
+bind ;z hint -z
+bind ;m hint -JFc img i => tri.excmds.open('https://lens.google.com/uploadbyurl?url='+i.src)
+bind ;M hint -JFc img i => tri.excmds.tabopen('https://lens.google.com/uploadbyurl?url='+i.src)
+bind ;gi hint -qi
+bind ;gI hint -qI
+bind ;gk hint -qk
+bind ;gy hint -qy
+bind ;gp hint -qp
+bind ;gP hint -qP
+bind ;gr hint -qr
+bind ;gs hint -qs
+bind ;gS hint -qS
+bind ;ga hint -qa
+bind ;gA hint -qA
+bind ;g# hint -q#
+bind ;gv hint -qW mpvsafe
+bind ;gw hint -qw
+bind ;gb hint -qb
+bind ;gF hint -qb
+bind ;gf hint -q
+bind <S-Insert> mode ignore
+bind <AC-Escape> mode ignore
+bind <AC-`> mode ignore
+bind <S-Escape> mode ignore
+bind a current_url bmark
+bind A bmark
+bind zi zoom 0.1 true
+bind zo zoom -0.1 true
+bind zm zoom 0.5 true
+bind zr zoom -0.5 true
+bind zM zoom 0.5 true
+bind zR zoom -0.5 true
+bind zz zoom 0
+bind zI zoom 3
+bind zO zoom 0.3
+bind . repeat
+bind <AS-ArrowUp><AS-ArrowUp><AS-ArrowDown><AS-ArrowDown><AS-ArrowLeft><AS-ArrowRight><AS-ArrowLeft><AS-ArrowRight>ba open https://www.youtube.com/watch?v=M3iOROuTuMA
+bind m gobble 1 markadd
+bind ` gobble 1 markjump
+bind / fillcmdline find
+bind ? fillcmdline find --reverse
+bind n findnext --search-from-view
+bind N findnext --search-from-view --reverse
+bind gn findselect
+bind ,<Space> nohlsearch
+bind gna tabopen https://gemini.google.com/app/bbcd62ddbb1d66bd
+bind goa open https://gemini.google.com/app/bbcd62ddbb1d66bd
+bind gwa winopen https://gemini.google.com/app/bbcd62ddbb1d66bd
+bind gpa winopen -private https://gemini.google.com/app/bbcd62ddbb1d66bd
+bind --mode=visual 0 js tri.dom.getSelection().modify("extend","backward","lineboundary")
+bind --mode=visual y composite js tri.dom.getSelection().toString() | clipboard yank
+bind --mode=visual # composite js document.location + '#:~:text=' + encodeURIComponent(tri.dom.getSelection().toString()) | clipboard yank
+bind --mode=visual s composite js tri.dom.getSelection().toString() | fillcmdline open search
+bind --mode=visual S composite js tri.dom.getSelection().toString() | fillcmdline tabopen search
+bind --mode=visual e js tri.dom.getSelection().modify("extend","forward","word")
+bind --mode=visual w js tri.visual.extendByWord(tri.dom.getSelection())
+bind --mode=visual j js tri.dom.getSelection().modify("extend","forward","line")
+bind --mode=visual q composite js tri.dom.getSelection().toString() | text2qr --timeout 5
+bind --mode=visual k js tri.dom.getSelection().modify("extend","backward","line")
+bind --mode=visual $ js tri.dom.getSelection().modify("extend","forward","lineboundary")
+bind --mode=visual o js tri.visual.reverseSelection(tri.dom.getSelection())
+bind --mode=hint <Backspace> hint.popKey
+bind --mode=hint <Escape> hint.reset
+bind --mode=hint <C-[> hint.reset
+bind --mode=hint <Tab> hint.focusNextHint
+bind --mode=hint <S-Tab> hint.focusPreviousHint
+bind --mode=hint <ArrowUp> hint.focusTopHint
+bind --mode=hint <ArrowDown> hint.focusBottomHint
+bind --mode=hint <ArrowLeft> hint.focusLeftHint
+bind --mode=hint <ArrowRight> hint.focusRightHint
+bind --mode=hint <Enter> hint.selectFocusedHint
+bind --mode=hint <Space> hint.selectFocusedHint
+bind --mode=browser <C-,> escapehatch
+bind --mode=browser <C-6> tab #
+"
+" Subconfig Settings
+"
+
+seturl www.google.com followpagepatterns.next ["Next"]
+seturl www.google.com followpagepatterns.prev ["Previous"]
+bindurl www.google.com gi composite focusinput -l ; text.end_of_line
+seturl ^https://teams.microsoft.com modeindicator false
+seturl ^https://teams.live.com modeindicator false
+"
+" Aliases
+"
+
+command alias command
+alias au autocmd
+alias aucon autocontain
+alias audel autocmddelete
+alias audelete autocmddelete
+alias blacklistremove autocmddelete DocStart
+alias b tab
+alias d dialog
+alias clsh clearsearchhighlight
+alias downloads tabopen about:downloads
+alias nohlsearch clearsearchhighlight
+alias noh clearsearchhighlight
+alias o open
+alias w winopen
+alias t tabopen
+alias tabgroupabort tgroupabort
+alias tabgroupclose tgroupclose
+alias tabgroupcreate tgroupcreate
+alias tabgrouplast tgrouplast
+alias tabgroupmove tgroupmove
+alias tabgrouprename tgrouprename
+alias tabgroupswitch tgroupswitch
+alias tabnew tabopen
+alias tabm tabmove
+alias tabo fillcmdline_tmp 3000 The :tabo alias has been removed. You can add it back with :command tabo tabonly
+alias tn tabnext_gt
+alias bn tabnext_gt
+alias tnext tabnext_gt
+alias bnext tabnext_gt
+alias tp tabprev
+alias tN tabprev
+alias bp tabprev
+alias bN tabprev
+alias tprev tabprev
+alias bprev tabprev
+alias bfirst tabfirst
+alias blast tablast
+alias tfirst tabfirst
+alias tlast tablast
+alias buffer tab
+alias bufferall taball
+alias bd tabclose
+alias bdelete tabclose
+alias quit tabclose
+alias q tabclose
+alias qa qall
+alias sanitize sanitise
+alias saveas! saveas --cleanup --overwrite
+alias tutorial tutor
+alias glossary define
+alias h help
+alias unmute mute unmute
+alias authors credits
+alias openwith hint -W
+alias ! exclaim
+alias !s exclaim_quiet
+alias containerremove containerdelete
+alias colours colourscheme
+alias colorscheme colourscheme
+alias colors colourscheme
+alias man help
+alias !js fillcmdline_tmp 3000 !js is deprecated. Please use js instead
+alias !jsb fillcmdline_tmp 3000 !jsb is deprecated. Please use jsb instead
+alias findrc js tri.native.getrcpath().then(tri.excmds.fillcmdline_notrail)
+alias get_current_url js tri.urlutils.decodeUrlForDisplay(document.location.href)
+alias current_url composite get_current_url | fillcmdline_notrail 
+alias stop js window.stop()
+alias zo zoom
+alias installnative nativeinstall
+alias nativeupdate updatenative
+alias mkt mktridactylrc
+alias mkt! mktridactylrc -f
+alias mktridactylrc! mktridactylrc -f
+alias mpvsafe js -p tri.excmds.shellescape(JS_ARG).then(url => tri.excmds.exclaim_quiet('mpv --no-terminal ' + url))
+alias drawingstop mouse_mode
+alias exto extoptions
+alias extpreferences extoptions
+alias extp extpreferences
+alias prefset setpref
+alias prefremove removepref
+alias tabclosealltoright tabcloseallto right
+alias tabclosealltoleft tabcloseallto left
+alias reibadailty jumble
+alias smoothscrollwizard composite set smoothscroll true; unbind h; unbind j; unbind k; unbind l; unbind <C-u>; unbind <C-d>; bind <D-j> scrollstart 0 100; bind <D-k> scrollstart 0 -100; bind <D-h> scrollstart -100 0; bind <D-l> scrollstart 100 0; bind <DC-d> scrollstart 0 500; bind <DC-u> scrollstart 0 -500; bind <U-j> scrollstop; bind <U-k> scrollstop; bind <U-h> scrollstop; bind <U-l> scrollstop; bind <U-J> scrollstop; bind <U-K> scrollstop; bind <U-H> scrollstop; bind <U-L> scrollstop; bind <UC-u> scrollstop; bind <UC-d> scrollstop; bind <UC-U> scrollstop; bind <UC-D> scrollstop; fillcmdline_tmp 2000 smooth scroll binds set up
+alias nosmoothscrollwizard composite set smoothscroll false; reset <D-j>; reset <D-k>; reset <D-h>; reset <D-l>; reset <DC-d>; reset <DC-u>; reset <U-j>; reset <U-k>; reset <U-h>; reset <U-l>; reset <U-J>; reset <U-K>; reset <U-H>; reset <U-L>; reset <UC-u>; reset <UC-d>; reset <UC-U>; reset <UC-D>; reset j; reset k; reset h; reset l; reset <C-d>; reset <C-u>; reset <C-f>; reset <C-b>; fillcmdline_tmp 2000 original scroll binds restored
+alias scrollsmoothwizard smoothscrollwizard
+alias noscrollsmoothwizard nosmoothscrollwizard
+"
+" Autocmds
+"
+
+autocmd DocLoad ^https://github.com/tridactyl/tridactyl/issues/new$ issue
+autocmd TriStart .* source_quiet
+" For syntax highlighting see https://github.com/tridactyl/vim-tridactyl
+" vim: set filetype=tridactyl

@@ -1,6 +1,9 @@
 nushell/.config/nushell/history.txt
-nvim/.config/nvim/lazy-lock.json
 helix/.config/helix/runtime
+herdr/.config/herdr/*
+!herdr/.config/herdr/config.toml
+!herdr/.config/herdr/.plugins.lock
+cosmic/.config/cosmic/com.system76.CosmicPortal/v1/screenshot
 
 # cargo global-install manifest. GNU Stow (see .stowrc) keeps Cargo.toml /
 # Cargo.lock / src/ out of $HOME, but git still needs to ignore build output.

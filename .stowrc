@@ -1,14 +1,15 @@
 # GNU Stow defaults, read on every `stow` invocation run from ~/.dotfiles.
-# IMPORTANT: stow 2.3.1 does NOT skip "#" comment lines — it tokenizes the
-# whole file and treats every non-option-looking word as an error. So this
-# file contains ONLY valid stow options. Keep prose out of here.
+# stow 2.3.1 does not treat "#" lines as comments. It splits every line into
+# words and takes any word that begins with a dash as an option, so keep
+# flags out of the prose below, even as examples.
 #
 # Why these ignores exist:
 # The `cargo` package holds an install manifest (Cargo.toml, Cargo.lock, src/)
 # next to the real config. Only .cargo/config.toml should be stowed into $HOME.
-# Stow 2.4+ would honor a per-package .stowignore; on 2.3.1 we use --ignore
-# regexes here. They are anchored at end-of-path and harmless to other packages
-# since none of them contain files named Cargo.toml / Cargo.lock / src / target.
+# Stow 2.4+ would honor a per-package .stowignore; on 2.3.1 the ignore
+# patterns below do that job. They are anchored at end of path and harmless
+# to other packages, since none of them hold files named Cargo.toml,
+# Cargo.lock, src or target.
 --ignore=Cargo\.toml
 --ignore=Cargo\.lock
 --ignore=src

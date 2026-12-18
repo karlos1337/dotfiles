@@ -2,6 +2,13 @@
 command = "ansible-language-server"
 args = ["--stdio"]
 
+# Kubernetes intellisense: la clave "kubernetes" es especial en yaml-language-server
+# y resuelve a https://raw.githubusercontent.com/yannh/kubernetes-json-schema/master/<versión>-standalone-strict/all.json
+# Para archivos fuera de estos globs, usar modeline:
+# # yaml-language-server: $schema=https://raw.githubusercontent.com/yannh/kubernetes-json-schema/master/v1.34.1-standalone-strict/all.json
+[language-server.yaml-language-server.config.yaml]
+schemas = { kubernetes = ["k8s/**/*.yaml", "k8s/**/*.yml", "manifests/**/*.yaml", "manifests/**/*.yml", "*.k8s.yml"] }
+
 [language-server.markdown-oxide]
 command = "markdown-oxide"
 
@@ -9,15 +16,24 @@ command = "markdown-oxide"
 command = "tailwindcss-language-server"
 args = ["--stdio"]
 
-[language-server.vue-language-server]
-command = "vue-language-server"
-args = ["--stdio"]
-config = { typescript = { tsdk = "/home/carlos/.bun/install/global/node_modules/typescript/lib" } }
+# vue plugin for typescript-language-server: provides TS semantics (definitions,
+# hover, completion, diagnostics) for .vue files. Required for Volar v3:
+# vue-language-server alone delegates all semantic features to this plugin.
+# Plugin + TS installed at ~/.local/share/vue-ls (TS 5.9.3 sibling, since
+# vue-language-server resolves its TS peer at install time).
+# plugins must be a TOML ARRAY — typescript-language-server ignores dicts.
+[language-server.typescript-language-server.config]
+plugins = [{ name = "@vue/typescript-plugin", location = "/home/carlos/.local/share/vue-ls/node_modules/@vue/typescript-plugin", languages = ["vue", "javascript", "typescript"] }]
 
 [language-server.astro-language-server]
 command = "astro-ls"
 args = ["--stdio"]
-config = { typescript = { tsdk = "/home/carlos/.bun/install/global/node_modules/typescript/lib" } }
+config.typescript.tsdk = "/home/carlos/.local/share/mise/installs/npm-typescript/5.9/node_modules/typescript/lib"
+
+[[language]]
+name = "json"
+auto-format = true
+formatter = { command = "/home/carlos/.config/helix/format.sh", args = ["json"] }
 
 [[language]]
 name = "markdown"
@@ -35,7 +51,13 @@ formatter = { command = "/home/carlos/.config/helix/format.sh", args = ["svelte"
 [[language]]
 name = "vue"
 auto-format = true
-language-servers = ["vue-language-server", "tailwindcss-ls"]
+# typescript-language-server (+ @vue/typescript-plugin) handles ALL semantic
+# features. vue-language-server is intentionally NOT in the list: Volar v3
+# requires the client to forward tsserver/request notifications to tsserver,
+# which helix does not do (helix issue #15663) — every failed lookup then
+# hangs ~20s until timeout. Its unique features (tag auto-rename) do not
+# justify the stalls.
+language-servers = ["typescript-language-server", "tailwindcss-ls"]
 formatter = { command = "/home/carlos/.config/helix/format.sh", args = ["vue"] }
 
 [[language]]

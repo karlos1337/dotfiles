@@ -67,6 +67,10 @@ fi
 if has_prettier; then
   RESULT=$(printf '%s' "$INPUT" | prettierd "$FAKE_FILE" 2>/dev/null)
   [ $? -eq 0 ] && [ -n "$RESULT" ] && INPUT="$RESULT"
+elif [ "$EXT" = "json" ]; then
+  # No prettier config found: fall back to jaq for standalone JSON files.
+  RESULT=$(printf '%s' "$INPUT" | jaq . 2>/dev/null)
+  [ $? -eq 0 ] && [ -n "$RESULT" ] && INPUT="$RESULT"
 fi
 
 printf '%s' "$INPUT"

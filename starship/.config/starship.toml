@@ -13,6 +13,15 @@
 # format = '[$output]($style)'
 # ignore_timeout = true
 
+add_newline = false
+right_format = "$cmd_duration$status$git_metrics"
+
+[status]
+disabled = false
+
+[git_metrics]
+disabled = false
+
 [aws]
 symbol = "  "
 

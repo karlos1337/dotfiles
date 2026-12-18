@@ -1,23 +1,43 @@
 {
-  "lastChangelogVersion": "0.80.3",
+  "lastChangelogVersion": "1.10.0",
   "theme": "dark",
   "defaultThinkingLevel": "high",
   "defaultProvider": "zai",
-  "defaultModel": "glm-5.2",
+  "defaultModel": "glm-5.4",
   "packages": [
     "npm:pi-zai-mcp",
     "npm:pi-zai-agents",
     "npm:@alexanderfortin/pi-zai-usage",
-    "npm:glm-vision",
     "npm:pi-native-search",
-    "npm:@estebanforge/pi-glm-tweaks",
-    "npm:@ghoulm370/pi-zai-vision",
     "npm:pi-rtk-optimizer",
     "npm:pi-hermes-memory",
     "npm:pi-mcp-adapter",
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@ayulab/pi-rewind",
     "npm:@juicesharp/rpiv-todo",
-    "npm:@plannotator/pi-extension"
-  ]
+    "npm:@plannotator/pi-extension",
+    "npm:@the-forge-flow/pi-rules",
+    "npm:pi-caveman"
+  ],
+  "providers": {
+    "zai": {
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "api": "openai-completions",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "thinkingFormat": "zai"
+      }
+    }
+  },
+  "extensions": [
+    "-builtin:mcp"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-zai-mcp\",\"scope\":\"user\"}": "0.2.27",
+    "{\"source\":\"npm:pi-zai-agents\",\"scope\":\"user\"}": "0.2.10",
+    "{\"source\":\"npm:@alexanderfortin/pi-zai-usage\",\"scope\":\"user\"}": "0.6.2",
+    "{\"source\":\"npm:@estebanforge/pi-glm-tweaks\",\"scope\":\"user\"}": "1.8.5",
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1"
+  }
 }
